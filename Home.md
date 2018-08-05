@@ -1,1 +1,6 @@
-Welcome to the myself_jyutping wiki!
+![](https://host.easylife.tw/pics/201804/RIME/02_RIME.png)
+
+## Rime輸入法安裝及使用簡易指南
+
+* [安裝](https://github.com/leimaau/myself_jyutping/wiki/安裝)
+* [使用](https://github.com/leimaau/myself_jyutping/wiki/使用)
