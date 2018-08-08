@@ -30,23 +30,15 @@ RIME輸入法在windows上稱爲「小狼毫輸入法」，最新安裝包[在�
 
 現在可以打字了，按 F4 或 Ctrl+\`，喚出選擇菜單，按↑和↓上下移动，按PageUp和PageDown前後翻頁，空格鍵確定，Shift鍵切換中英文。如果選擇了「粵拼」，按\`可以通過漢語拼音反查粵語拼音。
 
-![](https://img.jybb.me/jybb/rime-F4.jpg)
-
-![](https://tse1.mm.bing.net/th?id=OIP.qe8YPfGG1cY3_E5b-WP1HgAAAA&pid=Api)
+![](https://img.jybb.me/jybb/rime-F4.jpg) ![](https://tse1.mm.bing.net/th?id=OIP.qe8YPfGG1cY3_E5b-WP1HgAAAA&pid=Api)
 
 **現在介紹如何使用自製的南寧白話輸入方案與碼表**
 
-1、鼠標右鍵點擊桌面右下角![](http://ww1.sinaimg.cn/large/720db05fgw1eqljb9qfdwj203t014744.jpg)的「中」字圖標，選擇「用戶文件夾」。
+1、鼠標右鍵點擊桌面右下角![](http://ww1.sinaimg.cn/large/720db05fgw1eqljb9qfdwj203t014744.jpg)的「中」字圖標，選擇「用戶文件夾」。在開始菜單也有一樣的選項，用哪種方式選擇都可以。
 
-![](http://ww1.sinaimg.cn/large/720db05fgw1eqljes8ph7j206407iq3h.jpg)
+![](http://ww1.sinaimg.cn/large/720db05fgw1eqljes8ph7j206407iq3h.jpg) ![](https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1533739503371&di=2cbca277ad928a806934cf536ee1ec69&imgtype=0&src=http%3A%2F%2Fimg.bimg.126.net%2Fphoto%2FezWhei6PS-FHExhbKH64Eg%3D%3D%2F1206683225175673168.jpg)
 
-在開始菜單也有一樣的選項，用哪種方式選擇都可以。
-
-![](https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1533739503371&di=2cbca277ad928a806934cf536ee1ec69&imgtype=0&src=http%3A%2F%2Fimg.bimg.126.net%2Fphoto%2FezWhei6PS-FHExhbKH64Eg%3D%3D%2F1206683225175673168.jpg)
-
-2、將本項目的文件下載下來，每種輸入方案有兩種文件：以schema.yaml結尾的文件定義輸入方案，以dict.yaml結尾的文件定義了字典碼表，這兩個文件都可以用notepad++或其他編輯器打開。
-
-將這些輸入方案放入「用戶文件夾」中。
+2、將本項目的文件下載下來，每種輸入方案有兩種文件：以schema.yaml結尾的文件定義輸入方案，以dict.yaml結尾的文件定義了字典碼表，這兩個文件都可以用notepad++或其他編輯器打開。將這些輸入方案放入「用戶文件夾」中。
 
 ![](http://pcj4g4ziw.bkt.clouddn.com/image/wiki/%E5%B0%8F%E7%8B%BC%E6%AF%AB%E8%BE%93%E5%85%A5%E6%B3%95/%E7%94%A8%E6%88%B7%E6%96%87%E4%BB%B6%E5%A4%B9.jpg)
 
@@ -56,7 +48,7 @@ PS：「其他方案」由用戶自行選擇，本項目配備了「中古音輸
 
 ![](http://pcj4g4ziw.bkt.clouddn.com/image/wiki/%E5%B0%8F%E7%8B%BC%E6%AF%AB%E8%BE%93%E5%85%A5%E6%B3%95/opencc.jpg)
 
-PS：小狼毫已經有自帶的essay.txt，不需要覆蓋，這是用在無此文件的移動端中的，參看下面「Android上安裝與使用」。
+PS：小狼毫已經有自帶的essay.txt，不需要覆蓋，這是用在無此文件的移動端中的，參看下面的「Android上安裝與使用」。
 
 4、然後右鍵桌面右下角「中」字，或者在菜單欄中找「小狼毫輸入法\重新部署」，點擊「重新部署」，稍等片刻，完成。
 
@@ -66,21 +58,30 @@ PS：小狼毫已經有自帶的essay.txt，不需要覆蓋，這是用在無此
 
 ### Android上安裝與使用
 
-### 安卓機：使用「同文輸入法」
+RIME輸入法在Android上稱爲「同文輸入法」，最新安裝包[在此下載](https://github.com/osfans/trime/releases)，官方文檔在[這裏](https://github.com/osfans/trime/wiki/UserGuide)。
 
-除了hungmaau_jyutping.schema.yaml只能用於PC，其他的在安卓機都可以使用
+下面是簡易的安裝圖解，類似小狼毫輸入法，也是將.yaml和对应的.dict文件以及fonts文件夾放入手機的rime文件中，將opencc的文件覆蓋rime\opencc的文件。
 
-將.yaml和对应的.dict文件以及fonts文件夾放入手機的rime文件中
+!()[https://user-images.githubusercontent.com/16501929/39121157-583bfda6-4723-11e8-9cf0-b08718ca127e.jpg]
 
-opencc的文件覆蓋rime\opencc的文件
+PS：本項目提供essay.txt（八股文），如果rime文件夾中沒有八股文可以添加，有的話就不需要重複添加了；爲了正常顯示生僻字與IPA字符，fonts文件直接放入rime文件夾下即可。
 
-如果rime文件夾中沒有essay.txt（八股文）可以添加，有的話就不需要添加了
+### 其他平臺上安裝與使用
 
-### PC：使用「小狼毫輸入法」
+[RIME在各平臺的安裝方法](https://github.com/chromezh/unicode_nushu/wiki/Rime-%E5%9C%A8%E5%90%84%E5%B9%B3%E5%8F%B0%E7%9A%84%E5%AE%89%E8%A3%85%E6%96%B9%E6%B3%95)
 
-將.yaml和对应的.dict文件入小狼毫的「用戶文件夾」中，並安裝fonts文件夾中的字體到windows中
+[官方文檔](https://rime.im/docs/)
 
-opencc的文件覆蓋小狼毫的「程序文件夾\data\opencc」
+[致第一次安裝RIME的你](http://www.cnblogs.com/meetrice/p/5556238.html)
 
-小狼毫已經有自帶的essay.txt，不需要覆蓋
+[Rime輸入法—鼠鬚管(Squirrel)詞庫添加及配置](https://www.jianshu.com/p/cffc0ea094a7)
+
+[Rime增強計劃](http://tieba.baidu.com/p/4125987751)
+
+[trime.yaml詳解](https://github.com/osfans/trime/wiki/trime.yaml%E8%A9%B3%E8%A7%A3)
+
+
+
+
+
 
