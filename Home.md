@@ -36,11 +36,13 @@ RIME輸入法在windows上稱爲「小狼毫輸入法」，最新安裝包[在�
 
 **現在介紹如何使用自製的輸入方案**
 
-鼠標右鍵點擊桌面右下角![](http://ww1.sinaimg.cn/large/720db05fgw1eqljb9qfdwj203t014744.jpg)的「中」字圖標，彈出選擇窗口。
+鼠標右鍵點擊桌面右下角![](http://ww1.sinaimg.cn/large/720db05fgw1eqljb9qfdwj203t014744.jpg)的「中」字圖標，彈出選擇窗口，選擇「用戶文件夾」。
 
-選擇「用戶文件夾」。
+![](http://ww1.sinaimg.cn/large/720db05fgw1eqljes8ph7j206407iq3h.jpg)
 
-![](https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1533742131708&di=9aafb73f292131de3ddfcff0b719e7b7&imgtype=0&src=http%3A%2F%2Fs3.sinaimg.cn%2Fmw690%2F001TnYjugy6DZvxsHYK72%26690)
+在開始菜單也有一樣的選項，用哪種方式選擇都可以。
+
+![](https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1533739503371&di=2cbca277ad928a806934cf536ee1ec69&imgtype=0&src=http%3A%2F%2Fimg.bimg.126.net%2Fphoto%2FezWhei6PS-FHExhbKH64Eg%3D%3D%2F1206683225175673168.jpg)
 
 
 ### Android上安裝與使用
