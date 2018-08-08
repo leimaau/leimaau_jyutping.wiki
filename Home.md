@@ -20,25 +20,27 @@ RIME輸入法在windows上稱爲「小狼毫輸入法」，最新安裝包[在�
 
 3、安裝後會自動彈出預設輸入方案，根據自己需要選擇，之後在開始菜單也可以修改。
 
-![](https://host.easylife.tw/pics/201804/RIME/03_RIME.png)
+![](https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1533741215806&di=bdbf169b07f26ca4e08b5e25b9fe925d&imgtype=0&src=http%3A%2F%2Fdynamic-image.yesky.com%2F528x330%2FuploadImages%2F2016%2F068%2F13%2FO9658I48M83X.png)
 
 4、然後會彈出界面設定窗口，根據自己需要選擇，之後在開始菜單也可以修改。
 
-![](https://host.easylife.tw/pics/201804/RIME/04_RIME.png)
+![](http://img2.ph.126.net/hDV_HpKDfWJ4CmEOLB5GCQ==/2016486733255413335.png)
 
 5、安裝與設定就完成了。點擊桌面右下角語言欄，發現有「小狼毫」與「小狼毫（TSF）」兩個選項，在win8、win10中推薦選擇「小狼毫（TSF）」。
 
-現在可以打字了，按 F4 或 Ctrl+`，喚出選擇菜單，按↑和↓上下移动，按PageUp和PageDown前後翻頁，空格鍵確定。如果選擇了「粵拼」，按`可以通過漢語拼音反查粵語拼音。
+現在可以打字了，按 F4 或 Ctrl+\`，喚出選擇菜單，按↑和↓上下移动，按PageUp和PageDown前後翻頁，空格鍵確定，Shift鍵切換中英文。如果選擇了「粵拼」，按\`可以通過漢語拼音反查粵語拼音。
 
-![](http://ww2.sinaimg.cn/large/720db05fgw1eqlj8yomfwj20gq028glv.jpg)
+![](https://img.jybb.me/jybb/rime-F4.jpg)
 
-![](http://pcj4g4ziw.bkt.clouddn.com/image/section3.1/import.png)
+![](https://tse1.mm.bing.net/th?id=OIP.qe8YPfGG1cY3_E5b-WP1HgAAAA&pid=Api)
 
 **現在介紹如何使用自製的輸入方案**
 
-![](http://ww2.sinaimg.cn/large/720db05fgw1eqlj8yomfwj20gq028glv.jpg)
+鼠標右鍵點擊桌面右下角![](http://ww1.sinaimg.cn/large/720db05fgw1eqljb9qfdwj203t014744.jpg)的「中」字圖標，彈出選擇窗口。
 
+選擇「用戶文件夾」。
 
+![](https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1533742131708&di=9aafb73f292131de3ddfcff0b719e7b7&imgtype=0&src=http%3A%2F%2Fs3.sinaimg.cn%2Fmw690%2F001TnYjugy6DZvxsHYK72%26690)
 
 
 ### Android上安裝與使用
