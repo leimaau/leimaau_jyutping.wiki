@@ -38,7 +38,7 @@ RIME輸入法在windows上稱爲「小狼毫輸入法」，最新安裝包[在�
 
 ![](http://ww1.sinaimg.cn/large/720db05fgw1eqljes8ph7j206407iq3h.jpg) ![](https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1533739503371&di=2cbca277ad928a806934cf536ee1ec69&imgtype=0&src=http%3A%2F%2Fimg.bimg.126.net%2Fphoto%2FezWhei6PS-FHExhbKH64Eg%3D%3D%2F1206683225175673168.jpg)
 
-2、將本項目的文件下載下來，每種輸入方案有兩種文件：以schema.yaml結尾的文件定義輸入方案，以dict.yaml結尾的文件定義了字典碼表，這兩個文件都可以用notepad++或其他編輯器打開。將這些輸入方案放入「用戶文件夾」中。
+2、將本項目的文件下載下來，每種輸入方案有兩種文件：以schema.yaml結尾的文件定義輸入方案，以dict.yaml結尾的文件定義了字典碼表（這兩個文件都可以用notepad++或其他編輯器打開），將這些文件放入「用戶文件夾」中。
 
 ![](http://pcj4g4ziw.bkt.clouddn.com/image/wiki/%E5%B0%8F%E7%8B%BC%E6%AF%AB%E8%BE%93%E5%85%A5%E6%B3%95/%E7%94%A8%E6%88%B7%E6%96%87%E4%BB%B6%E5%A4%B9.jpg)
 
@@ -58,11 +58,11 @@ PS：小狼毫已經有自帶的essay.txt，不需要覆蓋，這是用在無此
 
 ### Android上安裝與使用
 
-RIME輸入法在Android上稱爲「同文輸入法」，最新安裝包[在此下載](https://github.com/osfans/trime/releases)，官方文檔在[這裏](https://github.com/osfans/trime/wiki/UserGuide)。
+RIME輸入法在Android上稱爲「同文輸入法」，最新安裝包[在此下載](https://github.com/osfans/trime/releases)，例如「trime-20170210.apk」，官方文檔在[這裏](https://github.com/osfans/trime/wiki/UserGuide)。
 
 下面是簡易的安裝圖解，類似小狼毫輸入法，也是將.yaml和对应的.dict文件以及fonts文件夾放入手機的rime文件中，將opencc的文件覆蓋rime\opencc的文件。
 
-!()[https://user-images.githubusercontent.com/16501929/39121157-583bfda6-4723-11e8-9cf0-b08718ca127e.jpg]
+![](https://user-images.githubusercontent.com/16501929/39121157-583bfda6-4723-11e8-9cf0-b08718ca127e.jpg)
 
 PS：本項目提供essay.txt（八股文），如果rime文件夾中沒有八股文可以添加，有的話就不需要重複添加了；爲了正常顯示生僻字與IPA字符，fonts文件直接放入rime文件夾下即可。
 
