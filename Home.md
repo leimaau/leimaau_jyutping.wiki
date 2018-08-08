@@ -28,8 +28,15 @@ RIME輸入法在windows上稱爲「小狼毫輸入法」，最新安裝包[在�
 
 5、安裝與設定就完成了。點擊桌面右下角語言欄，發現有「小狼毫」與「小狼毫（TSF）」兩個選項，在win8、win10中推薦選擇「小狼毫（TSF）」。
 
-現在可以打字了，按 F4 或 Ctrl+`，喚出選擇菜單，按↑和↓上下移动，按PageUp和PageDown前後翻頁，空格鍵確定。
+現在可以打字了，按 F4 或 Ctrl+`，喚出選擇菜單，按↑和↓上下移动，按PageUp和PageDown前後翻頁，空格鍵確定。如果選擇了「粵拼」，按`可以通過漢語拼音反查粵語拼音。
 
+![](http://ww2.sinaimg.cn/large/720db05fgw1eqlj8yomfwj20gq028glv.jpg)
+
+![](http://pcj4g4ziw.bkt.clouddn.com/image/section3.1/import.png)
+
+**現在介紹如何使用自製的輸入方案**
+
+![](http://ww2.sinaimg.cn/large/720db05fgw1eqlj8yomfwj20gq028glv.jpg)
 
 
 
