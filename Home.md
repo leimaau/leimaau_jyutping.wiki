@@ -2,21 +2,39 @@
 
 > #### [Rime輸入法官方網站](https://rime.im/)
 
-# Rime輸入法安裝及使用簡易指南
+## Rime輸入法安裝及使用簡易指南
 
-## 安裝
+### Windows上安裝與使用
 
-### Windows上安裝
 ![](https://host.easylife.tw/pics/201804/RIME/01_RIME.png)
+
+RIME輸入法在windows上稱爲「小狼毫輸入法」，最新安裝包[在此下載](https://rime.im/download/)，目前已經支持win10操作系統。
+
+1、點擊EXE文件運行安裝程序，輸入法程序需要比較高的系統權限，如果被某些殺毒軟件攔截，請放行。根據提示進行安裝，選擇文件夾，點擊安裝。
+
+![](http://img.esoyu.com/pic/201710/09141048_0d772815a9.jpg)
+
+2、安裝中，請內心等待。
+
+![](http://img.esoyu.com/pic/201710/09141110_f4def95b65.jpg)
+
+3、安裝後會自動彈出預設輸入方案，根據自己需要選擇，之後在開始菜單也可以修改。
 
 ![](https://host.easylife.tw/pics/201804/RIME/03_RIME.png)
 
+4、然後會彈出界面設定窗口，根據自己需要選擇，之後在開始菜單也可以修改。
+
 ![](https://host.easylife.tw/pics/201804/RIME/04_RIME.png)
 
-### Android上安裝
+5、安裝與設定就完成了。點擊桌面右下角語言欄，發現有「小狼毫」與「小狼毫（TSF）」兩個選項，在win8、win10中推薦選擇「小狼毫（TSF）」。
+
+現在可以打字了，按 F4 或 Ctrl+`，喚出選擇菜單，按↑和↓上下移动，按PageUp和PageDown前後翻頁，空格鍵確定。
 
 
-## 使用
+
+
+
+### Android上安裝與使用
 
 ### 安卓機：使用「同文輸入法」
 
