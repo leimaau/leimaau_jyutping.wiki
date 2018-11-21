@@ -24,7 +24,7 @@ RIME輸入法在windows上稱爲「小狼毫輸入法」，最新安裝包[在�
 
 4、然後會彈出界面設定窗口，根據自己需要選擇，之後在開始菜單也可以修改。
 
-![](http://pcj4g4ziw.bkt.clouddn.com/image/wiki/%E5%B0%8F%E7%8B%BC%E6%AF%AB%E8%BE%93%E5%85%A5%E6%B3%95/%E6%9A%97%E5%A0%82.jpg)
+![](http://wx3.sinaimg.cn/large/69144085gy1fxfy2t70z5j20db09daaj.jpg)
 
 5、安裝與設定就完成了，點擊桌面右下角語言欄，發現有「小狼毫」與「小狼毫（TSF）」兩個選項，在win8、win10中推薦選擇「小狼毫（TSF）」。
 
@@ -40,13 +40,13 @@ RIME輸入法在windows上稱爲「小狼毫輸入法」，最新安裝包[在�
 
 2、將本項目的文件下載下來，每種輸入方案有兩種文件：以schema.yaml結尾的文件定義輸入方案，以dict.yaml結尾的文件定義了字典碼表（這兩個文件都可以用notepad++或其他編輯器打開），將這些文件放入「用戶文件夾」中。
 
-![](http://pcj4g4ziw.bkt.clouddn.com/image/wiki/%E5%B0%8F%E7%8B%BC%E6%AF%AB%E8%BE%93%E5%85%A5%E6%B3%95/%E7%94%A8%E6%88%B7%E6%96%87%E4%BB%B6%E5%A4%B9.jpg)
+![](http://wx1.sinaimg.cn/large/69144085gy1fxfy2tspbjj215p0hk420.jpg)
 
 PS：「其他方案」由用戶自行選擇，本項目配備了「中古音輸入方案」與「雲龍國際音標輸入方案」；fonts文件夾配備了兩種字體文件，要顯示生僻字與IPA字符的話最好安裝進電腦中，雙擊安裝即可。
 
 3、類似第一步，不過這次打開的是小狼毫的「程序文件夾」，在「程序文件夾\data」路徑下有一「opencc」文件，這是作爲繁簡體轉換的程序，原來配備的只有繁簡轉換太簡單，這裏將本項目的opencc覆蓋過去（備份好原文件），可以實現大陸字形、傳統字形、香港字形、臺灣字形和日本字形的轉換。
 
-![](http://pcj4g4ziw.bkt.clouddn.com/image/wiki/%E5%B0%8F%E7%8B%BC%E6%AF%AB%E8%BE%93%E5%85%A5%E6%B3%95/opencc.jpg)
+![](http://wx3.sinaimg.cn/large/69144085gy1fxfy2stuyvj219e0hfjuw.jpg)
 
 PS：小狼毫已經有自帶的essay.txt，不需要覆蓋，這是用在無此文件的移動端中的，參看下面的「Android上安裝與使用」。
 
@@ -54,7 +54,7 @@ PS：小狼毫已經有自帶的essay.txt，不需要覆蓋，這是用在無此
 
 至此便可以使用自製的輸入方案了，按 F4 或 Ctrl+\`，喚出選擇菜單，選擇「南寧白話」，空格確定，開始打字，慢慢熟悉即可上手。
 
-![](http://pcj4g4ziw.bkt.clouddn.com/image/wiki/%E5%B0%8F%E7%8B%BC%E6%AF%AB%E8%BE%93%E5%85%A5%E6%B3%95/%E5%8D%97%E5%AE%81%E7%99%BD%E8%AF%9D%E8%BE%93%E5%85%A5%E6%96%B9%E6%A1%88.jpg)
+![](http://wx1.sinaimg.cn/large/69144085gy1fxfy2tgoipj20kt0ebdgh.jpg)
 
 ### Android上安裝與使用
 
